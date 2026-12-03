@@ -1,0 +1,21 @@
+{
+  "formatVersion": 1,
+  "kind": "language",
+  "moduleId": "community.pluginruntime.language.zh-cn",
+  "version": "1.0.0",
+  "locale": "zh-cn",
+  "name": "简体中文语言包",
+  "publisher": "简体中文本地化项目",
+  "description": "为工作台、扩展管理和运行日志提供简体中文界面。",
+  "categories": ["语言包"],
+  "license": "MIT",
+  "repository": "https://github.com/03PIE-Eve/Loom-Language-zh-CN",
+  "updateSource": {"repository": "https://github.com/03PIE-Eve/Loom-Language-zh-CN", "repositoryId": 1481657477},
+  "translations": [
+    {"id": "org.pluginruntime.startup", "path": "l10n.startup.json"},
+    {"id": "org.pluginruntime.packages", "path": "l10n.packages.json"},
+    {"id": "org.pluginruntime.desktop", "path": "l10n.desktop.json"},
+    {"id": "org.pluginruntime.desktop.logs", "path": "l10n.runtime-logs.json"},
+    {"id": "org.pluginruntime.workspace.extensions", "path": "l10n.workspace-extensions.json"}
+  ]
+}
