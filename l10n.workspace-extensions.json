@@ -1,4 +1,5 @@
 {
+  "extensions.companionMissing": "必需的配套扩展 %1 缺失或不兼容。请检查 %2，或将匹配的安装包放在所选文件的同一目录。",
   "extensions.defaultInstallFailed": "无法安装默认扩展包 %1。",
   "extensions.anAbsoluteExtensionDirectoryIsRequired": "扩展目录必须使用绝对路径。",
   "extensions.anUpdateCannotChangeTheExtensionS": "更新时不能更改扩展的插件标识符或类型。",

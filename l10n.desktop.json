@@ -1,4 +1,9 @@
 {
+  "extensions.installTogether": "一并安装",
+  "extensions.companionRequired": "必需",
+  "extensions.companionOptional": "可选",
+  "extensions.companionReuse": "已安装",
+  "extensions.companionUnavailable": "不可用",
   "accessibility.enterKey": "Enter 键",
   "accessibility.spaceKey": "空格键",
   "commands.commandFailed": "命令执行失败",
