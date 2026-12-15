@@ -21,6 +21,7 @@
   "package.invalidManifestPath": "扩展清单必须命名为 module.json。",
   "package.invalidOrDuplicateZIPEntry": "ZIP 条目无效或重复。",
   "package.invalidUpdateSource": "更新来源必须包含公开 GitHub 仓库及其仓库 ID。",
+  "package.invalidCompanion": "配套扩展的标识、更新来源或版本范围无效，请检查是否重复或引用自身。",
   "package.invalidWorkbenchCompatibility": "插件包的工作台发布契约无效。",
   "package.languagePackEntriesRequireASourceAnd": "语言包的每个词条都必须包含源消息标识符和译文。",
   "package.licenseMustBeALicenseExpressionOr": "license 必须是许可证表达式或 HTTP(S) URL。",
