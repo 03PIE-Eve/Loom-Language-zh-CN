@@ -10,7 +10,7 @@
 
 ## 切换显示语言
 
-在扩展详情中关闭简体中文语言包，重启工作台 后恢复英文。各扩展会使用它们提供的可用译文，缺少译文的内容沿用原文。
+在扩展详情中关闭简体中文语言包，重启工作台后恢复英文。各扩展会使用它们提供的可用译文，缺少译文的内容沿用原文。
 
 <!-- plugin_runtime:locale en -->
 The Simplified Chinese language pack provides a Simplified Chinese interface for the workbench, extension management, and run logs.
