@@ -17,6 +17,8 @@
   "extensions.cancelRemaining": "取消后续更新",
   "extensions.folderResults": "已核对 %1 项，失败或未能核对 %2 项。其余未提交。",
   "extensions.verifyInventory": "未能核对目标版本，请刷新扩展列表。",
+  "extensions.installLocalCatalog": "导入本地包…",
+  "extensions.catalogMismatch": "没有唯一匹配登记模块和仓库的安装包，请核对来源后重试。",
   "extensions.appLayout": "应用图标与文件夹",
   "extensions.newFolder": "新建文件夹…",
   "extensions.renameFolder": "重命名文件夹…",
