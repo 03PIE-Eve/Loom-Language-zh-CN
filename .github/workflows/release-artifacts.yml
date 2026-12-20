@@ -7,7 +7,7 @@ on:
         description: Immutable official Workbench SDK Release tag
         required: true
         type: string
-        default: sdk-v2.0.0
+        default: sdk-v2.2.0
 
 permissions:
   contents: read

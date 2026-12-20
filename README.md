@@ -24,7 +24,9 @@ cmake --build --preset release
 
 ## GitHub 发布
 
-使用与 `package.json` 中版本一致的标签，例如 `v1.0.0`。发布时附上 `build/release/dist/` 中的 `.pluginpkg` 和 `plugin-release.json`，保留生成的文件名。发布清单记录安装包摘要及 SDK 兼容版本，语言包的架构字段为 `any`。
+请用正式 SDK `sdk-v2.2.0` 构建 1.0.4。发布之前核对 `plugin-release.json` 中的 `workbenchVersion` 为 `2.2.0`、`workbenchContract` 为 `9`、`platform` 为 `any`，且归档摘要一致。1.0.3 的发行描述为契约 7，在契约 9 的工作台上请选本地导入。语言资源包本身不含原生模块。
+
+使用与 `package.json` 中版本一致的标签，例如 `v1.0.4`。发布时附上 `build/release/dist/` 中的 `.pluginpkg` 和 `plugin-release.json`，保留生成的文件名。发布清单记录安装包摘要及 SDK 兼容版本，语言包的架构字段为 `any`。
 
 ## 维护译文
 
