@@ -8,6 +8,8 @@
   "extensions.liveUpdateWhenIdle": "模块 %1 空闲时将在当前会话中换版。",
   "extensions.reviewFolderUpdates": "审阅整组更新…",
   "extensions.folderUpdateScope": "勾选要更新的独立插件，逐项提交。配套包须单独审阅。更新后可自行选择何时重启工作台。",
+  "extensions.onlyLiveUpdates": "只选当前可热更新",
+  "extensions.reviewBundledSeparately": "此插件由安装程序管理，请单独审阅，重启工作台后核对版本。",
   "extensions.applySelected": "应用所选更新",
   "extensions.finishCurrent": "当前更新完成后停止，后续选择不会提交。",
   "extensions.reviewCompanionsSeparately": "包含配套插件，请打开该插件单独审阅必需项和可选项。",
