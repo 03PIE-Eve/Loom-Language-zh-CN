@@ -30,6 +30,8 @@
   "extensions.installLocalCatalog": "导入本地包…",
   "extensions.catalogMismatch": "没有唯一匹配登记模块和仓库的安装包，请核对来源后重试。",
   "extensions.appLayout": "应用图标与文件夹",
+  "extensions.organizeInstalled": "安装后为新应用建文件夹…",
+  "extensions.organizeInstalledHint": "为本次新装的应用命名文件夹并切换到应用图标。已装插件保持原位。",
   "extensions.newFolder": "新建文件夹…",
   "extensions.renameFolder": "重命名文件夹…",
   "extensions.folderName": "文件夹名称（最多 32 个字符）",
