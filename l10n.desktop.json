@@ -749,6 +749,7 @@
   "extensions.continueOnlineInstall": "继续",
   "extensions.downloadingPackage": "正在下载插件包",
   "extensions.findingGitHubRelease": "正在检查 GitHub 发布",
+  "extensions.declaredUpdateSource": "包内声明的更新仓库 · %1\n",
   "extensions.githubPackageSource": "GitHub 来源：%1\n",
   "extensions.githubPackageUrl": "GitHub 仓库、发布页或插件包链接",
   "extensions.githubStars": "GitHub Star 数 %1",
