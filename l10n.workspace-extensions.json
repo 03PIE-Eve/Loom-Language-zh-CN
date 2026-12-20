@@ -1,4 +1,5 @@
 {
+  "github.requestTimedOut": "GitHub 请求超时。请检查网络或代理后重试，也可以从 GitHub 发行页手动下载文件。",
   "extensions.activationFailed": "激活失败",
   "extensions.waitingForDependencies": "正在等待依赖就绪",
   "extensions.companionMissing": "必需的配套扩展 %1 缺失或不兼容。请检查 %2，或将匹配的安装包放在所选文件的同一目录。",
