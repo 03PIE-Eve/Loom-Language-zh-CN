@@ -95,5 +95,8 @@
   "github.accountCredentialReadFailed": "无法从 Windows 凭据管理器读取 GitHub 凭据。",
   "github.accountCredentialWriteFailed": "无法将 GitHub 凭据保存到 Windows 凭据管理器。",
   "github.accountCredentialDeleteFailed": "无法从 Windows 凭据管理器删除 GitHub 凭据。",
+  "github.accountChanged": "另一窗口已更换 GitHub 登录，当前已同步。",
+  "github.accountCheckFailed": "暂时无法核验连接，已保留 GitHub 登录。请稍后重试。",
+  "github.accountRetrying": "连接暂时中断，正在重试本次登录…",
   "github.accountRevoked": "GitHub 拒绝了已保存的授权。请重新连接账号。"
 }
